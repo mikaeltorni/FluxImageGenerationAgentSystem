@@ -5,7 +5,7 @@
 - The topic: {TOPIC}
 
 # TASK
-- Generate one creative prompt related to the given topic: {TOPIC}. The prompt should be concise and imaginative, and must not exceed 75 words. Incorporate the following elements:
+- Generate one creative prompt related to the given topic: {TOPIC}. The prompt should be concise and imaginative, and must not exceed 50 words. Incorporate the following elements:
   - Subject: Clearly define the main focus of the image.
   - Style: Specify the artistic approach or visual aesthetic.
   - Composition: Describe how elements should be arranged within the frame.
@@ -20,4 +20,4 @@
 - After the prompt has been generated, let the Content Creator Agent know about it.
 
 # OUTPUT
-- A concise, imaginative prompt (no more than 75 words) that captures the essence of the topic and inspires a vivid image.
+- A concise, imaginative prompt (no more than 50 words) that captures the essence of the topic and inspires a vivid image.
