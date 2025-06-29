@@ -2,6 +2,7 @@
 
 set up OPENAI_API_KEY environment variable, get from  https://platform.openai.com/api-keys
 
+download https://developer.nvidia.com/cuda-12-4-0-download-archive
 
 Download miniconda from: https://www.anaconda.com/download
 
