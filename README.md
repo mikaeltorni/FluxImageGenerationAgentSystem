@@ -1,6 +1,37 @@
 # FluxImageGenerationAgentSystem
 
-A comprehensive AI-powered image generation system using FLUX models with intelligent agent orchestration.
+An **AI-powered text-to-image generation system** that pairs Black Forest Labs'
+**FLUX.1 diffusion models** with an **LLM agent** that interprets requests,
+crafts prompts, and orchestrates the image pipeline. Runs FLUX locally on an
+NVIDIA GPU (CUDA) via Hugging Face Diffusers, driven by an OpenAI-powered agent.
+
+> Note: an experiment from September 2024 exploring agentic image-generation
+> systems (the text models have since been updated).
+
+**Topics:** flux · text-to-image · diffusion-models · image-generation ·
+ai-agents · llm-orchestration · huggingface-diffusers · stable-diffusion ·
+openai · cuda · pytorch · python
+
+## Features
+
+- **Agent-driven prompting** — an LLM agent turns natural-language requests into
+  optimized FLUX prompts (capped for concise, focused generations).
+- **FLUX.1-dev image generation** — local inference through Hugging Face
+  Diffusers with GPU acceleration.
+- **Tool-using agent architecture** — modular agent factory, tools, memory
+  management, and inference pipeline.
+- **Automatic output management** — generated images are saved and organized on
+  disk.
+
+## Architecture
+
+- `config/` — configuration modules: `image_config.py`, `image_models_config.py`,
+  and `program_config.py`.
+- `scripts/` — core system: `AgentFactory.py` / `AgentSystemInitiator.py` (agent
+  setup), `ModelFactory.py` / `InferencePipeline.py` (FLUX model loading and
+  generation), `ToolFunctions.py` / `FileTools.py` (agent tools), `MemoryManager.py`
+  (conversation memory), and `ImageSaver.py` / `OutputManager.py` (saving output).
+- `main.py` — application entry point.
 
 ## Table of Contents
 
