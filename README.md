@@ -131,7 +131,7 @@ To use this model, follow these steps:
 
 #### 1. Request Access
 
-- Visit the model page: [https://huggingface.co/black-forest-labs/FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev)
+- Visit the [FLUX.1-dev model page on Hugging Face](https://huggingface.co/black-forest-labs/FLUX.1-dev)
 - Click the **"Request Access"** button (if available)
 - Wait for approval from the model owner
 
