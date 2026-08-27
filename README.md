@@ -29,9 +29,9 @@ pip install --no-cache-dir -r requirements.txt
 ```
 
 Configure `OPENAI_API_KEY`, install a compatible NVIDIA driver and CUDA
-toolkit, request access to the gated FLUX.1-dev model, then run `python main.py`.
+toolkit, request access to the gated FLUX.1-dev model, then run `python3 main.py`.
 
-## Features
+## FLUX.1 Text-to-Image Agent Features
 
 - **Agent-driven prompting** — an LLM agent turns natural-language requests into
   optimized FLUX prompts (capped for concise, focused generations).
@@ -52,13 +52,16 @@ toolkit, request access to the gated FLUX.1-dev model, then run `python main.py`
   (conversation memory), and `ImageSaver.py` / `OutputManager.py` (saving output).
 - `main.py` — application entry point.
 
-## Table of Contents
+## Contents
 
+- [Quickstart](#quickstart)
+- [FLUX.1 Text-to-Image Agent Features](#flux1-text-to-image-agent-features)
+- [Architecture](#architecture)
 - [Prerequisites](#prerequisites)
 - [Environment Setup](#environment-setup)
 - [Installation](#installation)
 - [Model Access Configuration](#model-access-configuration)
-- [Running the Application](#running-the-application)
+- [Running the FLUX.1 Text-to-Image Agent](#running-the-flux1-text-to-image-agent)
 
 ---
 
@@ -155,7 +158,7 @@ Paste your token when prompted.
 
 ---
 
-## Running the Application
+## Running the FLUX.1 Text-to-Image Agent
 
 Once all setup steps are complete, start the application:
 
@@ -172,7 +175,7 @@ with the image topic defined in `config/image_config.py`; `--count N` limits
 the number of agent iterations, while omitting it keeps the loop running until
 interrupted.
 
-## Troubleshooting and FAQ
+## FLUX.1 Text-to-Image Agent FAQ
 
 ### What does FluxImageGenerationAgentSystem generate?
 
