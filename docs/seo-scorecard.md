@@ -1,7 +1,7 @@
 # SEO Scorecard — FluxImageGenerationAgentSystem
 
 - Canonical URL: <https://github.com/mikaeltorni/FluxImageGenerationAgentSystem>
-- Round: 2   Date: 2026-08-27   Score: 56.5/100 (56.5/100 raw, 0 penalty; local candidate until push)
+- Round: 2   Date: 2026-08-27   Score: 57/100 (57/100 raw, 0 penalty; local candidate until push)
 - Verdict: local optimization complete for this round; public publication remains user-owned
 - Public remote status: About description/topics are current; README, community files, workflows, and this scorecard are merged locally on master and remain unpushed.
 
@@ -31,7 +31,7 @@
 | C2 | Heading semantics | 3 | 3 | README.md headings → one H1, logical H2 sections, and nested H3 details without rendered level skips | — |
 | C3 | Keyword coverage | 3 | 3 | README.md H1/first paragraph plus multiple H2 headings → primary phrase is used naturally in useful sections | — |
 | C4 | Runnable examples | 2 | 2 | README.md fenced command blocks → language-tagged, copy-pasteable quickstart commands checked against the local tree | — |
-| C5 | Accessible references | 2 | 1.5 | README.md link/image audit → relative files and heading targets resolve; labels and image alt text are descriptive | Improve any remaining external link labels if a future audit finds one. |
+| C5 | Accessible references | 2 | 2 | README.md link/image audit → relative files and heading targets resolve; labels and image alt text are descriptive | — |
 | C6 | Positioning | 2 | 2 | README.md FAQ, scope, and limitations → project purpose and non-goals are explicit | — |
 | D1 | Question-shaped FAQ | 3 | 3 | README.md → five or more question-shaped FAQ headings with explanatory answers | — |
 | D2 | llms.txt | 2 | 2 | llms.txt:1-40 → concise machine-readable definition, scope, canonical URL, and quickstart | — |
@@ -82,4 +82,4 @@
 | Round | Date | Score | What changed |
 | --- | --- | ---: | --- |
 | 1 | 2026-08-27 | 22/100 | Baseline audit recorded before this round's documentation and metadata changes. |
-| 2 | 2026-08-27 | 56.5/100 | README navigation, community trust files, CI checks, machine-readable discovery metadata, and local license/documentation corrections were merged; remaining public-surface work is user-owned. |
+| 2 | 2026-08-27 | 57/100 | README navigation, community trust files, CI checks, machine-readable discovery metadata, and local license/documentation corrections were merged; remaining public-surface work is user-owned. |
