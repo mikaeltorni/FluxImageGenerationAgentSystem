@@ -1,0 +1,29 @@
+# FluxImageGenerationAgentSystem
+
+FluxImageGenerationAgentSystem is a Python FLUX.1 text-to-image agent that orchestrates local diffusion generation for developers with NVIDIA GPUs.
+
+## Canonical pages
+
+- Repository: https://github.com/mikaeltorni/FluxImageGenerationAgentSystem
+- README: https://github.com/mikaeltorni/FluxImageGenerationAgentSystem/blob/master/README.md
+- Entry point: https://github.com/mikaeltorni/FluxImageGenerationAgentSystem/blob/master/main.py
+- Model configuration: https://github.com/mikaeltorni/FluxImageGenerationAgentSystem/tree/master/config
+- Core pipeline: https://github.com/mikaeltorni/FluxImageGenerationAgentSystem/tree/master/scripts
+- FLUX.1-dev model: https://huggingface.co/black-forest-labs/FLUX.1-dev
+
+## Quickstart
+
+```bash
+conda create --name fluxgen python=3.12.4 -y
+conda activate fluxgen
+pip install --no-cache-dir -r requirements.txt
+```
+
+Set `OPENAI_API_KEY`, install CUDA, authenticate to Hugging Face for the gated
+model, and run `python3 main.py`.
+
+## Scope
+
+The project is a local NVIDIA/CUDA experiment built from Python, OpenAI agent
+components, and Hugging Face Diffusers. It is not the official FLUX inference
+implementation and requires model access plus suitable GPU hardware.

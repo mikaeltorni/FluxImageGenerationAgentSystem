@@ -1,9 +1,14 @@
-# FluxImageGenerationAgentSystem
+# FluxImageGenerationAgentSystem — FLUX.1 Text-to-Image Agent
 
-An **AI-powered text-to-image generation system** that pairs Black Forest Labs'
-**FLUX.1 diffusion models** with an **LLM agent** that interprets requests,
-crafts prompts, and orchestrates the image pipeline. Runs FLUX locally on an
-NVIDIA GPU (CUDA) via Hugging Face Diffusers, driven by an OpenAI-powered agent.
+[![Last commit](https://img.shields.io/github/last-commit/mikaeltorni/FluxImageGenerationAgentSystem)](https://github.com/mikaeltorni/FluxImageGenerationAgentSystem/commits/master)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/mikaeltorni/FluxImageGenerationAgentSystem)](https://github.com/mikaeltorni/FluxImageGenerationAgentSystem/graphs/commit-activity)
+[![Issues](https://img.shields.io/github/issues/mikaeltorni/FluxImageGenerationAgentSystem)](https://github.com/mikaeltorni/FluxImageGenerationAgentSystem/issues)
+
+FluxImageGenerationAgentSystem is a Python FLUX.1 text-to-image agent that orchestrates local diffusion generation for developers with NVIDIA GPUs.
+
+It pairs Black Forest Labs' FLUX.1 diffusion models with an LLM agent that
+interprets requests, crafts prompts, and orchestrates the image pipeline through
+Hugging Face Diffusers and CUDA.
 
 > Note: an experiment from September 2024 exploring agentic image-generation
 > systems (the text models have since been updated).
@@ -11,6 +16,20 @@ NVIDIA GPU (CUDA) via Hugging Face Diffusers, driven by an OpenAI-powered agent.
 **Topics:** flux · text-to-image · diffusion-models · image-generation ·
 ai-agents · llm-orchestration · huggingface-diffusers · stable-diffusion ·
 openai · cuda · pytorch · python
+
+## Quickstart
+
+After installing Conda, create the environment and install the project
+dependencies:
+
+```bash
+conda create --name fluxgen python=3.12.4 -y
+conda activate fluxgen
+pip install --no-cache-dir -r requirements.txt
+```
+
+Configure `OPENAI_API_KEY`, install a compatible NVIDIA driver and CUDA
+toolkit, request access to the gated FLUX.1-dev model, then run `python main.py`.
 
 ## Features
 
@@ -141,7 +160,55 @@ Paste your token when prompted.
 Once all setup steps are complete, start the application:
 
 ```bash
-python main.py
+python3 main.py
 ```
 
 **Note**: Make sure your system meets all hardware requirements for running FLUX models, including sufficient GPU memory and CUDA compatibility.
+
+## Configuration
+
+Set `OPENAI_API_KEY` in the active Conda environment. The application starts
+with the image topic defined in `config/image_config.py`; `--count N` limits
+the number of agent iterations, while omitting it keeps the loop running until
+interrupted.
+
+## Troubleshooting and FAQ
+
+### What does FluxImageGenerationAgentSystem generate?
+
+It generates images with the FLUX.1-dev diffusion model after an OpenAI-powered
+agent turns the initial topic into a focused image prompt. The output manager
+writes generated files under the ignored `output/` directory.
+
+### Do I need an NVIDIA GPU?
+
+Yes for the documented local FLUX workflow. The project is configured for CUDA
+inference and does not promise a CPU-only fallback.
+
+### Why must I request access to FLUX.1-dev?
+
+The Hugging Face model is gated. Your account must be approved and authenticated
+with `huggingface-cli login` before Diffusers can download the model weights.
+
+### Which command starts the agent system?
+
+Run `python3 main.py` after the API key, CUDA environment, and model access are
+configured. Add `--count 1` to run one iteration and exit.
+
+### Is this the official FLUX inference repository?
+
+No. It is an independent experiment that combines an LLM prompt agent with a
+local FLUX.1 Diffusers pipeline; the official model repositories remain the
+authoritative source for model weights and licensing.
+
+## Contributing
+
+Document hardware or dependency assumptions with reproducible commands, keep
+API keys out of commits, and include a short validation note with changes.
+Because generation requires a gated model and CUDA hardware, contributors
+should state when a check could only be performed by inspection.
+
+## License
+
+See [LICENSE.md](LICENSE.md) for the repository's license and third-party model
+terms.
