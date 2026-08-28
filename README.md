@@ -6,6 +6,8 @@
 
 FluxImageGenerationAgentSystem is a Python FLUX.1 text-to-image agent that orchestrates local diffusion generation for developers with NVIDIA GPUs.
 
+![Diagram showing a text request passing through the FLUX.1 agent roles and CUDA Diffusers pipeline into a saved image](docs/generation-flow.svg)
+
 It pairs Black Forest Labs' FLUX.1 diffusion models with an LLM agent that
 interprets requests, crafts prompts, and orchestrates the image pipeline through
 Hugging Face Diffusers and CUDA.

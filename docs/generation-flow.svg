@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">FLUX.1 text-to-image agent generation flow</title>
+  <desc id="desc">A natural-language request is handled by four agents, sent through a Diffusers FLUX.1 pipeline on CUDA, and saved as an image.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <rect width="1280" height="640" rx="28" fill="#f6f8fa"/>
+  <text x="640" y="70" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="700" fill="#24292f">FLUX.1 text-to-image generation flow</text>
+  <rect x="45" y="248" width="235" height="145" rx="18" fill="#0969da"/>
+  <text x="163" y="305" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="white">Text request</text>
+  <text x="163" y="340" text-anchor="middle" font-family="sans-serif" font-size="18" fill="white">topic or image idea</text>
+  <rect x="355" y="165" width="300" height="310" rx="18" fill="#ddf4ff" stroke="#0969da" stroke-width="3"/>
+  <text x="505" y="220" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#0550ae">Agent system</text>
+  <text x="505" y="270" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#24292f">Project manager</text>
+  <text x="505" y="310" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#24292f">Prompt engineer</text>
+  <text x="505" y="350" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#24292f">Content creator</text>
+  <text x="505" y="390" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#24292f">Digital artist</text>
+  <text x="505" y="440" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#57606a">data/agents.py</text>
+  <rect x="730" y="248" width="260" height="145" rx="18" fill="#fff8c5" stroke="#bf8700" stroke-width="3"/>
+  <text x="860" y="300" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#7d4e00">Diffusers pipeline</text>
+  <text x="860" y="338" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#24292f">FLUX.1-dev on CUDA</text>
+  <rect x="1065" y="248" width="170" height="145" rx="18" fill="#1a7f37"/>
+  <text x="1150" y="305" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="white">Image</text>
+  <text x="1150" y="340" text-anchor="middle" font-family="sans-serif" font-size="18" fill="white">saved output</text>
+  <line x1="280" y1="320" x2="347" y2="320" stroke="#57606a" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="655" y1="320" x2="722" y2="320" stroke="#57606a" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="990" y1="320" x2="1057" y2="320" stroke="#57606a" stroke-width="4" marker-end="url(#arrow)"/>
+</svg>
