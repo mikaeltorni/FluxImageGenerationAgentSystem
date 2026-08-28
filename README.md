@@ -13,10 +13,6 @@ Hugging Face Diffusers and CUDA.
 > Note: an experiment from September 2024 exploring agentic image-generation
 > systems (the text models have since been updated).
 
-**Topics:** flux · text-to-image · diffusion-models · image-generation ·
-ai-agents · llm-orchestration · huggingface-diffusers · stable-diffusion ·
-openai · cuda · pytorch · python
-
 ## Quickstart
 
 After installing Conda, create the environment and install the project
