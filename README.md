@@ -29,6 +29,13 @@ pip install --no-cache-dir -r requirements.txt
 Configure `OPENAI_API_KEY`, install a compatible NVIDIA driver and CUDA
 toolkit, request access to the gated FLUX.1-dev model, then run `python3 main.py`.
 
+For a single test generation, run the agent once and list the saved PNG result:
+
+```bash
+python3 main.py --count 1
+find output -type f -name '*.png' -print
+```
+
 ## FLUX.1 Text-to-Image Agent Features
 
 - **Agent-driven prompting** — an LLM agent turns natural-language requests into
