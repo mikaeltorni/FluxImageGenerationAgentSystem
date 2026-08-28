@@ -1,0 +1,28 @@
+# FluxImageGenerationAgentSystem
+
+FluxImageGenerationAgentSystem is a local Python FLUX.1 text-to-image agent that orchestrates Diffusers generation on NVIDIA GPUs.
+
+## Canonical pages
+
+- Documentation site: https://mikaeltorni.github.io/FluxImageGenerationAgentSystem/
+- Repository: https://github.com/mikaeltorni/FluxImageGenerationAgentSystem
+- README: https://github.com/mikaeltorni/FluxImageGenerationAgentSystem/blob/master/README.md
+- Entry point: https://github.com/mikaeltorni/FluxImageGenerationAgentSystem/blob/master/main.py
+- Generation diagram: https://mikaeltorni.github.io/FluxImageGenerationAgentSystem/generation-flow.svg
+
+## Quickstart
+
+```bash
+conda create --name fluxgen python=3.12.4 -y
+conda activate fluxgen
+pip install --no-cache-dir -r requirements.txt
+python3 main.py
+```
+
+Set `OPENAI_API_KEY`, install compatible NVIDIA/CUDA software, and authenticate
+for the gated FLUX.1-dev model before running the agent.
+
+## Scope
+
+This is a local NVIDIA/CUDA experiment, not the official FLUX implementation
+or a hosted image-generation service.
