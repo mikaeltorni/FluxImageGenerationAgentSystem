@@ -4,7 +4,7 @@ title: "FluxImageGenerationAgentSystem"
 type: software
 abstract: "FluxImageGenerationAgentSystem is a Python FLUX.1 text-to-image agent that orchestrates local diffusion generation for developers with NVIDIA GPUs."
 authors:
-  - family-names: Torni
+  - family-names: Törni
     given-names: Mikael
 repository-code: "https://github.com/mikaeltorni/FluxImageGenerationAgentSystem"
 license: MIT
