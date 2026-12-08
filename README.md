@@ -17,7 +17,14 @@ Hugging Face Diffusers and CUDA.
 
 ## Quickstart
 
-After installing Conda, create the environment and install the project
+Clone the project before creating the Conda environment:
+
+```bash
+git clone --depth 1 https://github.com/mikaeltorni/FluxImageGenerationAgentSystem.git
+cd FluxImageGenerationAgentSystem
+```
+
+With Conda installed, prepare the Python environment and install the project
 dependencies:
 
 ```bash
